@@ -8,6 +8,8 @@ from google.genai import types
 
 # Page Setup
 st.set_page_config(page_title="AI FinOps Audit Dashboard", page_icon="🛡️", layout="wide")
+import os 
+from dotenv import load_dotenv
 load_dotenv()
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
