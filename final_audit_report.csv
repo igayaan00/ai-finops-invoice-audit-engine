@@ -1,0 +1,9 @@
+id,invoice_number,vendor_name,item,qty,billed_rate,total_amount,status,fraud_reason,money_saved
+1,INV-201,Sharma Electronics,Office Printer,2.0,12000.0,24000.0,APPROVED,None,0.0
+2,INV-202,Sharma Electronics,Office Printer,3.0,14500.0,43500.0,FLAGGED,OVERBILLING,7500.0
+3,INV-203,Kashi Logistics,Packaging Boxes,100.0,150.0,15000.0,APPROVED,None,0.0
+4,INV-201,Sharma Electronics,Office Printer,2.0,12000.0,24000.0,FLAGGED,DUPLICATE_INVOICE,24000.0
+5,INV-204,Metro IT Solutions,Dell Monitor,5.0,11000.0,55000.0,APPROVED,None,0.0
+6,INV-205,Metro IT Solutions,Dell Monitor,4.0,13500.0,54000.0,FLAGGED,OVERBILLING,10000.0
+7,INV-206,Verma Stationers,Gaming Chair,2.0,18000.0,36000.0,FLAGGED,UNAPPROVED_ITEM,36000.0
+8,INV-207,Kashi Logistics,Packaging Boxes,200.0,150.0,30000.0,APPROVED,None,0.0
